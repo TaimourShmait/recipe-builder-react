@@ -1,73 +1,39 @@
-# React + TypeScript + Vite
+# Recipe Keeper
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A recipe management app built with React and TypeScript. Features ingredient search, dynamic recipe building, and a saved recipe library. Demonstrates component composition, state management, conditional rendering, responsive Bootstrap design, and CRUD operations.
 
-Currently, two official plugins are available:
+## Note
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The ingredient images used in this application are sourced from Pexels and are for demonstration purposes only. This project prioritizes learning React concepts over image accuracy.
 
-## React Compiler
+## Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone this repository:  
+   `git clone https://github.com/TaimourShmait/recipe-builder-react.git`
+2. Navigate into the project directory:  
+   `cd recipe-builder-react`
+3. Install dependencies:  
+   `npm install`
+4. Start the development server:  
+   `npm run dev`
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Browse ingredients** from a curated list of 30+ common cooking ingredients with images.
+- **Search functionality** to quickly find specific ingredients by name.
+- **Dynamic recipe building** with cart-like functionality to add ingredients with quantities.
+- **Quantity management** with increment, decrement, and remove controls for each ingredient.
+- **Save recipes** with custom names to your personal recipe library.
+- **Recipe book** displaying all saved recipes with ingredient lists and thumbnails.
+- **Delete recipes** with confirmation prompts to manage your collection.
+- **Conditional page rendering** between Ingredients List and Recipe Book views without routing.
+- **Responsive design** optimized for desktop, tablet, and mobile devices down to 320px width.
+- **Component-based architecture** showcasing React props, state management, and TypeScript interfaces.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Technologies Used
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **React** with TypeScript for type-safe component development
+- **Bootstrap** for responsive styling and UI components
+- **Vite** for fast development and optimized building
+- **Bootstrap Icons** for consistent iconography throughout the app
+- **Pexels** for free ingredient images
