@@ -1,0 +1,290 @@
+:root {
+  --primary-color: #424649;
+  --secondary-color: rgb(243, 243, 243);
+}
+
+* {
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+body {
+  height: 100vh;
+}
+
+body,
+#root {
+  background-color: white;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+header,
+main {
+  margin: 0 3rem !important;
+}
+
+header,
+header button,
+footer,
+footer button {
+  font-size: 1.3rem !important;
+}
+
+footer {
+  color: var(--secondary-color);
+  background-color: var(--primary-color);
+}
+
+.ingredient-card {
+  width: 15rem;
+  padding-bottom: 1rem !important;
+  background-color: var(--secondary-color);
+}
+
+.ingredient-card img {
+  width: 100%;
+  height: 11rem;
+}
+
+#recipe-tab {
+  width: 40rem !important;
+  min-height: 30rem !important;
+  height: fit-content !important;
+  background-color: var(--secondary-color);
+}
+
+#recipe-tab,
+#recipe-tab #form input,
+.ingredient-card,
+.ingredient-card button {
+  font-size: 1.2rem !important;
+}
+
+.current-ingredient-card {
+  padding-bottom: 0.5rem !important;
+}
+
+.current-ingredient-card img {
+  width: 5rem;
+  height: 3.5rem;
+}
+
+.recipe-card {
+  background-color: var(--secondary-color);
+}
+
+.recipe-ingredient-img {
+  width: 4rem;
+  height: 4rem;
+  object-fit: cover;
+}
+
+#controls input,
+#controls button {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 1050px) {
+  #recipe-tab {
+    width: 30rem !important;
+  }
+
+  .ingredient-card {
+    width: 10rem;
+  }
+
+  .ingredient-card img {
+    width: 100%;
+    height: 8rem;
+  }
+
+  #recipe-tab,
+  .current-ingredient-card {
+    font-size: 1rem !important;
+  }
+
+  .current-ingredient-card img {
+    width: 3rem;
+    height: 2.5rem;
+  }
+}
+
+@media (max-width: 970px) {
+  #ingredients.d-flex {
+    flex-direction: column-reverse;
+  }
+
+  #recipe-tab {
+    width: 100% !important;
+    height: auto !important;
+    min-height: auto !important;
+    position: relative !important;
+  }
+
+  #recipe-tab,
+  #recipe-tab #form input,
+  .ingredient-card,
+  .ingredient-card button {
+    font-size: 1.2rem !important;
+  }
+
+  .crud-btns button {
+    width: 5rem;
+  }
+
+  .current-ingredient-card img {
+    width: 5rem;
+    height: 3.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  header {
+    margin: 0 !important;
+  }
+
+  .nav-btns {
+    width: 100%;
+  }
+
+  header.d-flex {
+    flex-direction: column;
+    justify-content: center !important;
+    gap: 1rem;
+  }
+
+  header div.d-flex {
+    flex-direction: column;
+  }
+
+  header div button {
+    width: 100% !important;
+  }
+
+  #form-ingredients.d-flex {
+    align-items: flex-start !important;
+  }
+
+  .current-ingredient-card img {
+    width: 4rem;
+    height: 3rem;
+  }
+
+  .crud-btns button {
+    width: auto;
+  }
+
+  .ingredient-card {
+    width: 8rem;
+  }
+
+  .ingredient-card,
+  .ingredient-card button {
+    font-size: 1rem !important;
+  }
+
+  .ingredient-card button i {
+    display: none;
+  }
+
+  .ingredient-card img {
+    width: 100%;
+    height: 7rem;
+  }
+}
+
+@media (max-width: 450px) {
+  #root {
+    gap: 1rem;
+  }
+
+  .ingredient-card {
+    width: 100% !important;
+    font-size: 1.5rem !important;
+  }
+
+  .ingredient-card img {
+    height: 9rem;
+  }
+
+  .ingredient-card button {
+    width: 90%;
+    justify-content: center;
+    font-size: 1.2rem !important;
+    padding: 0.5rem !important;
+  }
+
+  .ingredient-card button i {
+    display: block;
+  }
+
+  #recipe-tab {
+    padding: 1rem !important;
+  }
+
+  #recipe-tab,
+  #recipe-tab input,
+  .current-ingredient-card {
+    font-size: 1rem !important;
+  }
+
+  .current-ingredient-card {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .current-ingredient-card img {
+    width: 100% !important;
+    height: 8rem;
+  }
+
+  #recipe-tab,
+  .current-ingredient-card-details {
+    font-size: 1.2rem !important;
+  }
+
+  .current-ingredient-card-details.d-flex {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .crud-btns {
+    width: 100%;
+    justify-content: space-between !important;
+  }
+
+  .crud-btns button {
+    flex: 1;
+    font-size: 0.9rem !important;
+  }
+
+  #controls input,
+  #recipe-tab input {
+    font-size: 1.1rem !important;
+  }
+
+  #save-clear.d-flex {
+    flex-direction: column;
+  }
+
+  #ingredients-list {
+    justify-content: center !important;
+  }
+
+  .recipe-card h4 {
+    font-size: 1.1rem !important;
+  }
+
+  .recipe-ingredient-img {
+    width: 3rem;
+    height: 3rem;
+  }
+}
